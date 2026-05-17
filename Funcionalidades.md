@@ -129,7 +129,7 @@ Menu Arquivo → Exportar → HTML standalone.
 - Preserva tema usado no preview
 
 > [!NOTE]
-> Export PDF está no [[Roadmap|roadmap]].
+> Export PDF está no [roadmap](https://github.com/adrianocaldeira/meu-markdown#%EF%B8%8F-roadmap).
 
 ## Associação de arquivos
 

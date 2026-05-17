@@ -6,18 +6,18 @@ Bem-vindo! Aqui você encontra o manual detalhado do **Meu Markdown**. Para vis�
 
 | Página | Para quem |
 |---|---|
-| [[Instalacao\|Instalação]] | Quem quer baixar e usar |
-| [[Primeiros-passos\|Primeiros passos]] | Quem instalou agora |
-| [[Funcionalidades]] | Quem quer explorar todos os recursos |
-| [[Atalhos-de-teclado\|Atalhos de teclado]] | Quem prefere o teclado |
-| [[FAQ]] | Quando algo não funciona como esperado |
+| [Instalação](Instalacao) | Quem quer baixar e usar |
+| [Primeiros passos](Primeiros-passos) | Quem instalou agora |
+| [Funcionalidades](Funcionalidades) | Quem quer explorar todos os recursos |
+| [Atalhos de teclado](Atalhos-de-teclado) | Quem prefere o teclado |
+| [FAQ](FAQ) | Quando algo não funciona como esperado |
 
 ## 🛠️ Tópicos técnicos
 
 | Página | Conteúdo |
 |---|---|
-| [[Arquitetura]] | MVVM, fluxo do preview, scheme `mdnav://`, persistência |
-| [[Versao-e-atualizacoes\|Versão e atualizações]] | Política SemVer, como bumpar, onde achar releases |
+| [Arquitetura](Arquitetura) | MVVM, fluxo do preview, scheme `mdnav://`, persistência |
+| [Versão e atualizações](Versao-e-atualizacoes) | Política SemVer, como bumpar, onde achar releases |
 
 ## 🤝 Contribuir
 
