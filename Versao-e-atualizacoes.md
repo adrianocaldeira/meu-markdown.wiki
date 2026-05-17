@@ -31,14 +31,29 @@ Cada release inclui:
 - `MeuMarkdown.exe` — single-file portable
 - **Release notes** geradas automaticamente a partir dos commits
 
-## Notificação de novas versões
+## Verificar atualizações (a partir da v1.3.0)
 
-> [!NOTE]
-> O Meu Markdown **não tem auto-update**. Para saber de releases novas:
-> - **Watch the repo** no GitHub (Settings → Notifications → Watching → "Releases only")
-> - Ou consulte a [página de releases](https://github.com/adrianocaldeira/meu-markdown/releases) manualmente
+O app verifica a release mais recente no GitHub quando você abre **Ajuda → Verificar atualizações**. Não há checagem automática em background — o trigger é sempre manual.
 
-Atualizar é simples: baixe o novo instalador e execute por cima do existente. Suas preferências (`state.json`) são preservadas.
+### Versão instalada (via instalador)
+
+Quando há uma versão nova, o botão **"Atualizar agora"** baixa o novo `MeuMarkdown-Setup-vX.Y.Z.exe` direto do release, valida a integridade via SHA-256, fecha o app e executa o instalador silenciosamente. O app reabre na nova versão.
+
+- **Per-user** (default — instalado pra você só, sem UAC): atualização totalmente silenciosa.
+- **Per-machine** (você escolheu "Instalar pra todos os usuários" no wizard): a janela mostra um aviso "vai pedir permissão de administrador (UAC)" antes de prosseguir.
+- Se você tem abas com mudanças não salvas, o app pergunta antes de fechar — você pode cancelar a atualização.
+
+### Versão portable
+
+Não tem auto-update — o app não foi "instalado", então não há setup pra executar. O botão **"Baixar instalador"** abre a página do release no browser pra você baixar a nova versão do `MeuMarkdown.exe` portable manualmente.
+
+### Diagnóstico
+
+Eventos de atualização ficam em `%LocalAppData%\MeuMarkdown\update.log` (append-only, sem rotação). Útil se algo der errado durante a atualização.
+
+### Quero saber de novas versões antes mesmo de abrir o app
+
+Recomendamos **Watch the repo** no GitHub (Settings → Notifications → Watching → "Releases only"). Ou consulte a [página de releases](https://github.com/adrianocaldeira/meu-markdown/releases) periodicamente.
 
 ## Para devs — bumpar versão
 

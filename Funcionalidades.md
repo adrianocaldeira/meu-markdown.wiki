@@ -17,6 +17,7 @@ Todos os recursos do Meu Markdown organizados por categoria.
 - [Zen mode e Typewriter mode](#zen-mode-e-typewriter-mode)
 - [Exportação](#exportação)
 - [Associação de arquivos](#associação-de-arquivos)
+- [Verificar atualizações](#verificar-atualizações)
 - [Persistência de estado](#persistência-de-estado)
 
 ---
@@ -140,6 +141,20 @@ O instalador (opcional) registra:
 - "Abrir com Meu Markdown" no menu de contexto
 
 Reversível: desinstale o app ou re-associe via Configurações do Windows → Aplicativos padrão.
+
+## Verificar atualizações
+
+A partir da **v1.3.0**, o menu **Ajuda → Verificar atualizações** abre uma janela que consulta a release mais recente no GitHub.
+
+Quando há versão nova:
+
+- **Instalação per-user** (default): botão **"Atualizar agora"** baixa o instalador novo, valida SHA-256, fecha o app e executa o setup silenciosamente. App reabre na nova versão. Sem prompt de UAC.
+- **Instalação per-machine** ("para todos os usuários"): mesmo fluxo, mas com aviso prévio de que o Windows vai pedir permissão de administrador.
+- **Versão portable**: botão muda pra **"Baixar instalador"** e abre a página do release no browser pra baixa manual.
+
+Se você está editando arquivos sem salvar quando clica em "Atualizar agora", o app pergunta antes de fechar — você pode cancelar.
+
+Sem checagem automática em background — o trigger é sempre manual via menu. Detalhes em [[Versao-e-atualizacoes]].
 
 ## Persistência de estado
 

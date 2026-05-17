@@ -48,7 +48,7 @@ Vantagens:
 
 Desvantagens:
 - Sem ícone no Menu Iniciar
-- Sem auto-update (não temos auto-update mesmo na versão instalada — atualização é manual via novo download)
+- Sem auto-update — a versão instalada (via instalador) tem botão "Atualizar agora" em Ajuda → Verificar atualizações; o portable só consegue abrir a página do release no browser. Veja [[Versao-e-atualizacoes]].
 
 ---
 

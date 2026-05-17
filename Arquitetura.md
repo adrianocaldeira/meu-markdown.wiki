@@ -88,7 +88,9 @@ src/MeuMarkdown/
 ├── ViewModels/             — MainViewModel, DocumentTabViewModel
 ├── Services/               — MarkdownService, NavigationService, WorkspaceService, AppStateService,
 │                             FileService, FileAssociationService, RecentFilesService,
-│                             WorkspaceSearchService, EditorSearchService, ExportService, FuzzyMatcher
+│                             WorkspaceSearchService, EditorSearchService, ExportService, FuzzyMatcher,
+│                             UpdateService, AutoUpdateService, InstallContext, IRegistryReader,
+│                             UpdateLogger, VersionInfo
 ├── Controls/               — UserControls (MarkdownPreview, ActivityBar, FindReplaceBar,
 │   ├── Panels/             SidebarHost, QuickSwitcherPopup, e Panels: Explorer, Outline,
 │                             Search, Settings)
@@ -125,11 +127,27 @@ Fonte única em `Directory.Build.props` (`<Version>`). Lida em:
 
 Para bumpar: `scripts/bump-version.ps1 X.Y.Z`.
 
+## Auto-update (v1.3.0+)
+
+Três serviços coordenam o fluxo de atualização do app instalado:
+
+| Serviço | Responsabilidade |
+|---|---|
+| `UpdateService` | Consulta `releases/latest` da API do GitHub. Retorna `UpdateInfo` com versão remota, URL do `.exe`, SHA-256 digest e tamanho do asset. Não baixa nada. |
+| `InstallContext` | Detecta se o app foi instalado per-user, per-machine, ou está rodando portable. Lê a chave `Software\MeuMarkdown\InstallScope` no registro (gravada pelo Inno Setup); cai em heurística por path quando a chave não existe (compat com instalações ≤ v1.2.1). |
+| `AutoUpdateService` | Orquestra o fluxo completo quando o usuário clica "Atualizar agora": cleanup de downloads antigos → download streaming com progresso → validação de tamanho → validação SHA-256 → coordena fechamento via `MainWindow.TryShutdownForUpdate()` → executa `Setup.exe /SILENT /RESTARTAPPLICATIONS` → encerra o app. |
+
+`UpdateWindow` é puramente UI — instancia o serviço, reflete `IProgress<AutoUpdateProgress>` na barra de progresso e trata os estados de resultado (`Completed`, `IntegrityError`, `NetworkError`, `UserCancelled`, `LaunchError`).
+
+Eventos importantes vão pra `%LocalAppData%\MeuMarkdown\update.log` via `UpdateLogger` (append-only).
+
+Todo o stack é unit-testável: `HttpClient` é injetável (via `StubHttpHandler` nos testes), `IRegistryReader` tem fake em memória, e `AutoUpdateService` aceita um `launcher: Func<string, bool>` pros testes não executarem binários reais.
+
 ## Testes
 
 `tests/MeuMarkdown.Tests/` — xUnit. Cobertura focada em:
 
-- Services puros (MarkdownService, FuzzyMatcher, WorkspaceService, AppStateService, RecentFilesService, EditorSearchService, WorkspaceSearchService)
+- Services puros (MarkdownService, FuzzyMatcher, WorkspaceService, AppStateService, RecentFilesService, EditorSearchService, WorkspaceSearchService, InstallContext, AutoUpdateService, UpdateService)
 - Comportamentos do editor (AutoPair, ListContinuation, FencedCodeDetector)
 
 Rodar: `dotnet test`.
