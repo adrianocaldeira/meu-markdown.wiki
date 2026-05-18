@@ -166,6 +166,6 @@ Tudo armazenado em `%AppData%\MeuMarkdown\state.json`:
 - Workspace ativo
 - Lista de abas abertas + aba ativa
 - Arquivos recentes (até 10)
-- Preferências (typewriter, sync scroll, tema override, etc.)
+- Preferências (typewriter, sync scroll, modo de visualização, tema override, etc.)
 
 Apagar o `state.json` reseta tudo (mas mantém o app instalado).
