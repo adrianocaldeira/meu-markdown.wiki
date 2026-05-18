@@ -135,7 +135,7 @@ Três serviços coordenam o fluxo de atualização do app instalado:
 |---|---|
 | `UpdateService` | Consulta `releases/latest` da API do GitHub. Retorna `UpdateInfo` com versão remota, URL do `.exe`, SHA-256 digest e tamanho do asset. Não baixa nada. |
 | `InstallContext` | Detecta se o app foi instalado per-user, per-machine, ou está rodando portable. Lê a chave `Software\MeuMarkdown\InstallScope` no registro (gravada pelo Inno Setup); cai em heurística por path quando a chave não existe (compat com instalações ≤ v1.2.1). |
-| `AutoUpdateService` | Orquestra o fluxo completo quando o usuário clica "Atualizar agora": cleanup de downloads antigos → download streaming com progresso → validação de tamanho → validação SHA-256 → coordena fechamento via `MainWindow.TryShutdownForUpdate()` → executa `Setup.exe /SILENT /RESTARTAPPLICATIONS` → encerra o app. |
+| `AutoUpdateService` | Orquestra o fluxo completo quando o usuário clica "Atualizar agora": cleanup de downloads antigos → download streaming com progresso → validação de tamanho → validação SHA-256 → coordena fechamento via `MainWindow.TryShutdownForUpdate()` → executa `Setup.exe /SILENT /NORESTART` → encerra o app. O relaunch após o install vem do `[Run] Check: WizardSilent` do próprio Inno Setup (`MeuMarkdown.iss`). |
 
 `UpdateWindow` é puramente UI — instancia o serviço, reflete `IProgress<AutoUpdateProgress>` na barra de progresso e trata os estados de resultado (`Completed`, `IntegrityError`, `NetworkError`, `UserCancelled`, `LaunchError`).
 
