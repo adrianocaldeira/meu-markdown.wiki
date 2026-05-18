@@ -154,7 +154,7 @@ Quando há versão nova:
 
 Se você está editando arquivos sem salvar quando clica em "Atualizar agora", o app pergunta antes de fechar — você pode cancelar.
 
-Sem checagem automática em background — o trigger é sempre manual via menu. Detalhes em [[Versao-e-atualizacoes]].
+A partir da v1.4.0, o app verifica atualizações automaticamente em background ao iniciar — se houver versão nova, um toast discreto aparece no canto inferior, e o app também pergunta se quer atualizar antes de fechar. Verificação manual continua disponível via Ajuda → Verificar atualizações. Detalhes em [[Versao-e-atualizacoes]].
 
 ## Persistência de estado
 

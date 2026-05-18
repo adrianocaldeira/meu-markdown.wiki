@@ -33,7 +33,11 @@ Cada release inclui:
 
 ## Verificar atualizações (a partir da v1.3.0)
 
-O app verifica a release mais recente no GitHub quando você abre **Ajuda → Verificar atualizações**. Não há checagem automática em background — o trigger é sempre manual.
+O app consulta a release mais recente no GitHub em três momentos:
+
+1. **Automaticamente no startup** (a partir da v1.4.0 — silencioso, ~10s depois de abrir). Se houver versão nova, um toast discreto aparece no canto inferior direito com os botões "Atualizar agora" / "Mais tarde". Dispensar fecha o toast só pra sessão atual.
+2. **Diálogo no fechar** — se há versão nova pendente e você fecha o app sem ter atualizado, ele pergunta "Atualizar antes de sair?". As opções são *Sim* (atualiza), *Não* (sai e marca a versão como dispensada — não pergunta de novo até sair uma versão maior) e *Cancelar* (não fecha).
+3. **Manual via menu** (Ajuda → Verificar atualizações) — sempre disponível, mesmo se você dispensou as outras duas formas.
 
 ### Versão instalada (via instalador)
 
