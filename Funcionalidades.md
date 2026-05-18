@@ -167,7 +167,9 @@ Tudo armazenado em `%AppData%\MeuMarkdown\state.json`:
 - Painel ativo (Explorer/Outline/Search/Settings)
 - Workspace ativo
 - Lista de abas abertas + aba ativa
+- Lista de abas fixadas (pinned)
 - Arquivos recentes (até 10)
 - Preferências (typewriter, sync scroll, modo de visualização, tema override, etc.)
+- Versão dispensada do checker de atualização (pra não perguntar de novo até sair uma maior)
 
 Apagar o `state.json` reseta tudo (mas mantém o app instalado).

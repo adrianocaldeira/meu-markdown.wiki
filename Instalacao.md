@@ -82,7 +82,8 @@ O instalador sai em `installer/dist/`.
 ## Onde o Meu Markdown grava dados
 
 - Estado da janela, abas e preferências: `%AppData%\MeuMarkdown\state.json`
-- Cache do WebView2: `%LocalAppData%\MeuMarkdown\WebView2UserData\`
+- Cache do WebView2: `%LocalAppData%\MeuMarkdown\WebView2\`
+- Log de atualizações: `%LocalAppData%\MeuMarkdown\update.log`
 - Lista de arquivos recentes: dentro de `state.json`
 
 Pra **resetar tudo**: feche o app e apague essas pastas.

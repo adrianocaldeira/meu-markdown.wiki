@@ -109,7 +109,7 @@ WebView2 (motor Edge) é responsável pela maior parte. Esperado: ~150-300 MB. S
 ### Onde ficam os meus dados?
 
 - Estado e preferências: `%AppData%\MeuMarkdown\state.json`
-- Cache do WebView2: `%LocalAppData%\MeuMarkdown\WebView2UserData\`
+- Cache do WebView2: `%LocalAppData%\MeuMarkdown\WebView2\`
 - Seus arquivos `.md`: onde você os salva
 
 ### Como resetar tudo?
