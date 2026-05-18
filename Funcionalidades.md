@@ -41,6 +41,7 @@ Conversão Markdown → HTML via [Markdig](https://github.com/xoofx/markdig) (su
 - **Debounce de 300 ms** — não re-renderiza a cada tecla
 - **CSS GitHub-flavored** alinhado ao tema do app (claro/escuro)
 - **Imagens locais** funcionam via scheme `https://local.assets/`
+- **Clique direito no preview** abre menu de contexto com **Copiar** (seleção), **Copiar endereço do link**, **Copiar imagem** — sem opções intrusivas do Edge (print, reload, etc).
 
 ## Múltiplas abas
 
