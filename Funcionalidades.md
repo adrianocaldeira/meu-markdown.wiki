@@ -47,7 +47,7 @@ Conversão Markdown → HTML via [Markdig](https://github.com/xoofx/markdig) (su
 - Cada arquivo aberto vira uma aba
 - Aba com mudanças não salvas tem indicador (●)
 - `Ctrl+W` fecha a aba ativa
-- Drag-and-drop reordena (em desenvolvimento)
+- Drag-and-drop reordena: clique e arraste uma aba pra trocar de posição
 - Clicar em link `.md` no preview abre nova aba automaticamente
 - **Clique direito na aba** abre menu de contexto com: fechar esta aba, fixar/desafixar, fechar todas exceto esta, fechar todas exceto fixadas, fechar à esquerda, fechar à direita, fechar inalteradas
 - Abas fixadas mostram um ícone de pin antes do nome e são preservadas entre sessões (`pinnedTabs` em `state.json`)
