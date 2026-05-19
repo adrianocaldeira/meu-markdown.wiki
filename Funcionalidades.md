@@ -73,6 +73,7 @@ Internamente, esses links viram `mdnav://open?path=...`. O WebView2 intercepta o
 - Apenas `.md`/`.markdown` por padrão; toggle "Mostrar todos os arquivos" disponível
 - Clicar em arquivo abre em nova aba
 - Atualização ao vivo (FileSystemWatcher)
+- **Ordenação** (menu de 3 pontinhos → Ordenar por): **Nome** (natural sort — entende números, então `pbi-31` vem antes de `pbi-292` como o Windows Explorer) ou **Data de modificação** (mais recente primeiro). Preferência persistida.
 
 ## Outline
 
