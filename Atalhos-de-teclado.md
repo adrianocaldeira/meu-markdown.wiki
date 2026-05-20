@@ -58,6 +58,20 @@ Todos os atalhos do Meu Markdown, agrupados por categoria.
 |---|---|
 | `[[` | Abre autocomplete de wiki-links (lista arquivos `.md` do workspace) |
 
+## Explorer
+
+| Atalho | Ação |
+|---|---|
+| `Ctrl+N` | Novo arquivo `.md` (cria no dir selecionado, abre dialog de nome) |
+| `Ctrl+Shift+N` | Nova pasta |
+| `Ctrl+C` | Copiar arquivo/pasta selecionado |
+| `Ctrl+X` | Recortar arquivo/pasta selecionado |
+| `Ctrl+V` | Colar (no diretório selecionado ou no root) |
+| `Del` | Excluir arquivo/pasta selecionado |
+
+> [!TIP]
+> Arrastar arquivos entre pastas no Explorer **move** por padrão. Segure `Ctrl` enquanto arrasta pra **copiar**. O clipboard é compatível com o Windows Explorer — copia num e cola no outro.
+
 ## Modos de foco
 
 | Atalho | Ação |
