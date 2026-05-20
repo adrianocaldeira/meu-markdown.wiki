@@ -7,6 +7,8 @@
 - [Instalação](Instalacao)
 - [Primeiros passos](Primeiros-passos)
 - [Funcionalidades](Funcionalidades)
+- [Wiki-Links](Wiki-Links)
+- [Diagramas e Fórmulas](Diagramas-e-Formulas)
 - [Atalhos de teclado](Atalhos-de-teclado)
 - [FAQ](FAQ)
 

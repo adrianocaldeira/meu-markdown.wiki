@@ -52,6 +52,12 @@ Todos os atalhos do Meu Markdown, agrupados por categoria.
 | `Ctrl+\` | Mostrar/ocultar sidebar |
 | `Ctrl+Shift+O` | Abrir painel Outline |
 
+## Autocomplete
+
+| Atalho | Ação |
+|---|---|
+| `[[` | Abre autocomplete de wiki-links (lista arquivos `.md` do workspace) |
+
 ## Modos de foco
 
 | Atalho | Ação |

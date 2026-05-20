@@ -9,6 +9,8 @@ Bem-vindo! Aqui você encontra o manual detalhado do **Meu Markdown**. Para vis�
 | [Instalação](Instalacao) | Quem quer baixar e usar |
 | [Primeiros passos](Primeiros-passos) | Quem instalou agora |
 | [Funcionalidades](Funcionalidades) | Quem quer explorar todos os recursos |
+| [Wiki-Links](Wiki-Links) | Como linkar entre `.md` pelo nome (`[[Foo]]`) |
+| [Diagramas e Fórmulas](Diagramas-e-Formulas) | Mermaid e KaTeX no preview |
 | [Atalhos de teclado](Atalhos-de-teclado) | Quem prefere o teclado |
 | [FAQ](FAQ) | Quando algo não funciona como esperado |
 
