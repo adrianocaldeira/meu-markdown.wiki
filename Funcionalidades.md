@@ -146,6 +146,10 @@ O instalador (opcional) registra:
 
 Reversível: desinstale o app ou re-associe via Configurações do Windows → Aplicativos padrão.
 
+**Instância única**: abrir um arquivo `.md` com o Meu Markdown já aberto não cria
+uma segunda janela — o arquivo entra como nova aba na janela existente, que é
+trazida para frente. Vale para duplo clique no Explorer, "Abrir com" e linha de comando.
+
 ## Verificar atualizações
 
 A partir da **v1.3.0**, o menu **Ajuda → Verificar atualizações** abre uma janela que consulta a release mais recente no GitHub.
