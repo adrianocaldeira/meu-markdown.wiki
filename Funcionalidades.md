@@ -146,6 +146,12 @@ O instalador (opcional) registra:
 
 Reversível: desinstale o app ou re-associe via Configurações do Windows → Aplicativos padrão.
 
+**Definir como padrão pelo app**: o menu **Ferramentas → "Definir .md como padrão"**
+fixa o Meu Markdown como programa padrão de `.md`. A escolha é gravada de forma
+assinada (o mesmo mecanismo que o Windows usa quando você escolhe pelas Configurações),
+então **fica fixada e não se perde**. Se o Windows recusar por proteção do sistema, o
+app oferece abrir as Configurações de aplicativos padrão para você concluir.
+
 **Instância única**: abrir um arquivo `.md` com o Meu Markdown já aberto não cria
 uma segunda janela — o arquivo entra como nova aba na janela existente, que é
 trazida para frente. Vale para duplo clique no Explorer, "Abrir com" e linha de comando.
